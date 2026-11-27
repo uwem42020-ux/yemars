@@ -27,7 +27,7 @@
     "axios": "^1.13.5",
     "nuxt-schema-org": "^6.2.9",
     "nuxt-site-config": "^3.2.20",
-    "resend": "^6.20.0",
+    "resend": "^6.40.0",
     "vee-validate": "^4.15.0",
     "zod": "^3.24.0"
   }

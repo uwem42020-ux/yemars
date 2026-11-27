@@ -39,7 +39,7 @@
                   Start Your Project <span class="arrow1"><i class="fa-solid fa-arrow-right"></i></span>
                   <span class="arrow2"><i class="fa-solid fa-arrow-right"></i></span>
                 </a>
-                <!-- Link to services-index page -->
+                <!-- Link to services page -->
                 <NuxtLink to="/services" class="theme-btn14">
                   Explore Solutions <span class="arrow1"><i class="fa-solid fa-arrow-right"></i></span>
                   <span class="arrow2"><i class="fa-solid fa-arrow-right"></i></span>
@@ -84,7 +84,9 @@
       </div>
     </div>
     <!--==== HERO AREA END ==== -->
-
+ <!--==== CLIENT MARQUEE START ==== -->
+    <ClientMarquee />
+    <!--==== CLIENT MARQUEE END ==== -->
     <!--==== DOMAIN AREA START ==== -->
     <div id="domain-section" class="domain6">
       <div class="container">
@@ -634,6 +636,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import LeadModal from '~/components/LeadModal.vue'
+import ClientMarquee from '~/components/ClientMarquee.vue'
 
 // ===== SEO META TAGS (FIXED: absolute URLs for og:image and twitter:image) =====
 useSeoMeta({
@@ -1907,10 +1910,11 @@ const handleLeadSubmitted = (data) => {
     margin-bottom: 30px;
   }
   
+  /* ✅ FIX: single column on mobile to stop clustering */
   .tab-services-grid,
   .tab-items-grid,
   .quick-links-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
   }
   
   .mobile-about-layout,
@@ -1995,10 +1999,48 @@ const handleLeadSubmitted = (data) => {
     font-size: 28px;
   }
   
+  /* ✅ FIX: swipeable tabs strip on mobile */
+  .tabs-nav {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+    gap: 8px;
+    scrollbar-width: none;
+  }
+  .tabs-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .tab-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+  
+  /* ✅ FIX: tighter word gaps on mobile headings */
+  .spaced-heading .split-line div {
+    margin-right: 4px;
+  }
+  
+  /* ✅ FIX: tighter section spacing on mobile */
+  .about6,
+  .choose6,
+  .domain6,
+  .all-services {
+    padding: 50px 0;
+  }
+  .quick-links {
+    padding: 20px 0 50px;
+  }
+  
   .tab-services-grid,
-  .tab-items-grid,
-  .quick-links-grid {
+  .tab-items-grid {
     grid-template-columns: 1fr;
+  }
+  
+  .quick-links-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
   
   .quick-link-card {
@@ -2076,6 +2118,16 @@ const handleLeadSubmitted = (data) => {
   
   .tab-item-card span {
     font-size: 13px;
+  }
+  
+  /* ✅ FIX: smaller icon circle on small phones */
+  .tab-icon-large {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 18px;
+  }
+  .tab-icon-large i {
+    font-size: 26px;
   }
   
   .quick-link-card {

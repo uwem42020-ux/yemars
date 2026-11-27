@@ -26,6 +26,10 @@ export default defineNuxtConfig({
   ],
 
   compatibilityDate: '2026-02-07',
+
+  components: [
+    { path: '~/components', pathPrefix: false }
+  ],
   
   css: ['~/assets/css/main.css'],
   

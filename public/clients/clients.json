@@ -1,0 +1,67 @@
+﻿[
+    {
+        "url":  "https://nimart.ng",
+        "slug":  "nimart",
+        "industry":  "E-commerce",
+        "year":  2025,
+        "summary":  "Nimart is a Nigerian online marketplace. We designed and built their storefront — product catalogue, cart, checkout flow and mobile-first layout.",
+        "stack":  "Nuxt 3 + Tailwind CSS",
+        "name":  "Nimart",
+        "service":  "E-commerce website",
+        "alt":  "Nimart logo - e-commerce website built by Yemars Technology",
+        "outcome":  "",
+        "file":  "nimart.png"
+    },
+    {
+        "url":  "https://revivalland.tv",
+        "slug":  "revivalland",
+        "industry":  "Media",
+        "year":  2017,
+        "summary":  "Revival Land is a Christian media platform. We built their public-facing site — sermon archive, media library and responsive layout for mobile audiences.",
+        "stack":  "Nuxt 3",
+        "name":  "Revival Land",
+        "service":  "Corporate website",
+        "alt":  "Revival Land logo - media platform built by Yemars Technology",
+        "outcome":  "",
+        "file":  "revivalland.gif"
+    },
+    {
+        "url":  "https://streamvilleestate.com",
+        "slug":  "streamville",
+        "industry":  "Real estate",
+        "year":  2026,
+        "summary":  "Streamville Estate is a Nigerian property developer. We built their marketing site — property listings, enquiry forms and a mobile-optimised browsing experience.",
+        "stack":  "Nuxt 3 + Tailwind CSS",
+        "name":  "Streamville Estate",
+        "service":  "Property listing website",
+        "alt":  "Streamville Estate logo - real estate website built by Yemars Technology",
+        "outcome":  "",
+        "file":  "streamville.webp"
+    },
+    {
+        "url":  "https://tbashgloballimited.com",
+        "slug":  "tbash-global",
+        "industry":  "Logistics",
+        "year":  2026,
+        "summary":  "TBASH Global Limited is a logistics and supply chain company. We built their corporate site — service overview, company profile and contact pipeline.",
+        "stack":  "Nuxt 3 + Tailwind CSS",
+        "name":  "TBASH Global Limited",
+        "service":  "Corporate website",
+        "alt":  "TBASH Global Limited logo - logistics website built by Yemars Technology",
+        "outcome":  "",
+        "file":  "tbash-global.webp"
+    },
+    {
+        "url":  "https://vibestale.com",
+        "slug":  "vibestale",
+        "industry":  "Entertainment",
+        "year":  2026,
+        "summary":  "Vibestale is a Nigerian entertainment and lifestyle brand. We built their public website — brand presentation, content sections and mobile layout.",
+        "stack":  "Nuxt 3",
+        "name":  "Vibestale",
+        "service":  "Corporate website",
+        "alt":  "Vibestale logo - website built by Yemars Technology",
+        "outcome":  "",
+        "file":  "vibestale.png"
+    }
+]

@@ -35,10 +35,10 @@
               </div>
 
               <div class="yemars-footer-social">
-                <a href="https://www.facebook.com/yemarstech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/yemarstech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/company/yemars-technology" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://twitter.com/yemarstech" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://web.facebook.com/profile.php?id=100066707894600" target="_blank" rel="noopener noreferrer" aria-label="Yemars Technology on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/yemarstechnology" target="_blank" rel="noopener noreferrer" aria-label="Yemars Technology on Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://youtube.com/@yemarstechnology" target="_blank" rel="noopener noreferrer" aria-label="Yemars Technology on YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://x.com/yemarstech" target="_blank" rel="noopener noreferrer" aria-label="Yemars Technology on X"><i class="fa-brands fa-x-twitter"></i></a>
               </div>
             </div>
           </div>
@@ -53,10 +53,10 @@
                   <div class="yemars-footer-list">
                     <ul>
                       <li><NuxtLink to="/">Home</NuxtLink></li>
-                      <li><NuxtLink to="/services/">Our Services</NuxtLink></li>
-                      <li><NuxtLink to="/pricing/">Pricing</NuxtLink></li>
-                      <li><NuxtLink to="/about/">About Us</NuxtLink></li>
-                      <li><NuxtLink to="/contact/">Contact Us</NuxtLink></li>
+                      <li><NuxtLink to="/services">Our Services</NuxtLink></li>
+                      <li><NuxtLink to="/pricing">Pricing</NuxtLink></li>
+                      <li><NuxtLink to="/about">About Us</NuxtLink></li>
+                      <li><NuxtLink to="/contact">Contact Us</NuxtLink></li>
                     </ul>
                   </div>
                 </div>
@@ -68,12 +68,12 @@
                   <h4>Our Services</h4>
                   <div class="yemars-footer-list">
                     <ul>
-                      <li><NuxtLink to="/services/corporate-app/">Corporate Web App</NuxtLink></li>
-                      <li><NuxtLink to="/services/ecommerce-systems/">E-Commerce Systems</NuxtLink></li>
-                      <li><NuxtLink to="/services/premium-web-apps/">Premium Web Apps</NuxtLink></li>
-                      <li><NuxtLink to="/services/mobile-applications/">Mobile Apps</NuxtLink></li>
-                      <li><NuxtLink to="/services/app-maintenance/">App Maintenance</NuxtLink></li>
-                      <li><NuxtLink to="/services/fintech-app/">Fintech App</NuxtLink></li>
+                      <li><NuxtLink to="/services/corporate-app">Corporate Web App</NuxtLink></li>
+                      <li><NuxtLink to="/services/ecommerce-systems">E-Commerce Systems</NuxtLink></li>
+                      <li><NuxtLink to="/services/premium-web-apps">Premium Web Apps</NuxtLink></li>
+                      <li><NuxtLink to="/services/mobile-applications">Mobile Apps</NuxtLink></li>
+                      <li><NuxtLink to="/services/app-maintenance">App Maintenance</NuxtLink></li>
+                      <li><NuxtLink to="/services/fintech-app">Fintech App</NuxtLink></li>
                     </ul>
                   </div>
                 </div>
@@ -98,7 +98,7 @@
         </div>
 
         <!-- Service Areas -->
-        <div class="row mt-40">
+        <div class="row mt-4">
           <div class="col-12">
             <FooterLocations />
           </div>

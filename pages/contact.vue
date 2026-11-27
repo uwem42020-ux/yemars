@@ -105,20 +105,20 @@
               </a>
             </div>
             
-            <!-- Social Links -->
+            <!-- Social Links (Fixed) -->
             <div class="social-card">
               <h3>Follow Us</h3>
               <div class="social-links">
-                <a href="#" class="social-link facebook" aria-label="Facebook">
+                <a href="https://web.facebook.com/profile.php?id=100066707894600" target="_blank" rel="noopener noreferrer" class="social-link facebook" aria-label="Yemars Technology on Facebook">
                   <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
                 </a>
-                <a href="#" class="social-link instagram" aria-label="Instagram">
+                <a href="https://www.instagram.com/yemarstechnology" target="_blank" rel="noopener noreferrer" class="social-link instagram" aria-label="Yemars Technology on Instagram">
                   <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="#" class="social-link linkedin" aria-label="LinkedIn">
-                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <a href="https://youtube.com/@yemarstechnology" target="_blank" rel="noopener noreferrer" class="social-link youtube" aria-label="Yemars Technology on YouTube">
+                  <i class="fa-brands fa-youtube" aria-hidden="true"></i>
                 </a>
-                <a href="#" class="social-link twitter" aria-label="Twitter">
+                <a href="https://x.com/yemarstech" target="_blank" rel="noopener noreferrer" class="social-link twitter" aria-label="Yemars Technology on X">
                   <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
                 </a>
               </div>
@@ -318,7 +318,7 @@
       </div>
     </section>
 
-    <!-- FAQ Section -->
+    <!-- FAQ Section (Fixed with FAQPage schema wrapper) -->
     <section class="faq-section">
       <div class="container">
         <div class="section-header">
@@ -326,7 +326,7 @@
           <p>Common questions about working with us</p>
         </div>
 
-        <div class="faq-grid">
+        <div class="faq-grid" itemscope itemtype="https://schema.org/FAQPage">
           <div v-for="(faq, index) in faqs" :key="index" class="faq-card" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
             <div class="faq-question" @click="toggleFaq(index)" :aria-expanded="activeFaq === index" :aria-controls="`faq-answer-${index}`">
               <h4 itemprop="name">{{ faq.q }}</h4>
@@ -494,12 +494,20 @@ const submitForm = async () => {
   formError.value = ''
 
   try {
-    // Simulate API call - replace with actual endpoint
-    await new Promise(resolve => setTimeout(resolve, 1500))
-    
+    await $fetch('/api/contact', {
+      method: 'POST',
+      body: {
+        name: form.name,
+        email: form.email,
+        phone: form.phone,
+        service: form.service,
+        budget: form.budget,
+        message: form.message
+      }
+    })
+
     success.value = true
-    
-    // Reset form after 5 seconds
+
     setTimeout(() => {
       form.name = ''
       form.email = ''
@@ -509,9 +517,9 @@ const submitForm = async () => {
       form.message = ''
       success.value = false
     }, 5000)
-    
+
   } catch (error) {
-    formError.value = 'Failed to send message. Please try again.'
+    formError.value = error?.data?.statusMessage || 'Failed to send message. Please try again.'
   } finally {
     submitting.value = false
   }
@@ -785,8 +793,8 @@ const faqs = [
   color: white;
 }
 
-.social-link.linkedin {
-  background: #0077b5;
+.social-link.youtube {
+  background: #ff0000;
   color: white;
 }
 
