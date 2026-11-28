@@ -166,6 +166,7 @@ export default defineNuxtConfig({
   // Runtime config
   runtimeConfig: {
     resendApiKey: process.env.RESEND_API_KEY,
+    supabaseServiceKey: process.env.SUPABASE_SERVICE_KEY,
     fromEmail: process.env.FROM_EMAIL || 'Yemars Technology <info@yemars.ng>',
     toEmail: process.env.TO_EMAIL || 'uwem42020@gmail.com',
     
