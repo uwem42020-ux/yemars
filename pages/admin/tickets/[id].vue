@@ -169,8 +169,9 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import { useTicketRealtime } from '~/composables/useTicketRealtime'
 
 const route = useRoute()
 const router = useRouter()
@@ -191,6 +192,22 @@ const newStatus = ref('open')
 const updatingStatus = ref(false)
 
 const ticketNumber = computed(() => route.params.id)
+
+// Realtime: subscribe to new messages for this ticket
+const { newMessages } = useTicketRealtime(
+  computed(() => ticket.value?.id || null)
+)
+
+// When a new message arrives via realtime, append it to the list
+watch(newMessages, (msgs) => {
+  if (msgs.length > 0) {
+    const latest = msgs[msgs.length - 1]
+    const exists = messages.value.some((m) => m.id === latest.id)
+    if (!exists) {
+      messages.value.push(latest)
+    }
+  }
+}, { deep: true })
 
 const initials = (name) => {
   if (!name) return '?'

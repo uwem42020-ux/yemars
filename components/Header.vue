@@ -100,6 +100,9 @@
               <li>
                 <NuxtLink to="/contact/" :class="{ active: $route.path === '/contact/' }">Contact</NuxtLink>
               </li>
+              <li>
+                <NuxtLink to="/support" :class="{ active: $route.path === '/support' }">Open Ticket</NuxtLink>
+              </li>
             </ul>
           </nav>
 
@@ -179,7 +182,7 @@
                   </li>
                   
                   <li class="mobile-mega-section">
-                    <span class="mobile-mega-title">Networking</span>
+                    <span class="mega-menu-title">Networking</span>
                     <ul class="mobile-mega-sub">
                       <li><NuxtLink to="/services/networking/" @click="toggleMobileMenu">Office Networking</NuxtLink></li>
                       <li><NuxtLink to="/services/networking/" @click="toggleMobileMenu">Wireless Setup</NuxtLink></li>
@@ -224,6 +227,9 @@
               </li>
               <li>
                 <NuxtLink to="/contact/" @click="toggleMobileMenu">Contact</NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/support" @click="toggleMobileMenu">Open Ticket</NuxtLink>
               </li>
               <li>
                 <a href="/#domain-section" class="mobile-cta" @click="toggleMobileMenu">Get Started</a>
